@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Todo List</title>
+<style>
+  body { font-family: Arial, sans-serif; padding: 20px; }
+  .todo-list { list-style: none; padding: 0; }
+  .todo-item { padding: 10px; margin-bottom: 5px; background: #f0f0f0; cursor: pointer; border-radius: 95px; color: brown;font-size: x-large;
+  width:270px;}
+</style>
+</head>
+<body>
+
+<h2 style="background-color: blueviolet;color: whitesmoke;font-size: xx-large;text-align: center;">Todo List</h2>
+<ul class="todo-list">
+  <li class="todo-item">completed HTML5</li>
+  <li class="todo-item">Completed CSS3</li>
+  <li class="todo-item">Completed Bootstrap,TailwindCSS</li>
+  <li class="todo-item">Completed PowerBi</li>
+  <li class="todo-item">learning React-native</li>
+  <li class="todo-item">in the process of Javascript</li>
+</ul>
+
+<script>
+function deleteTodo(item) {
+  item.remove(); // Remove the clicked todo item
+}
+
+// Event delegation for todo items
+document.querySelector(".todo-list").addEventListener("click", (e) => {
+  if (e.target.classList.contains("todo-item")) {
+    deleteTodo(e.target);
+  }
+});
+</script>
+
+</body>
+</html>
